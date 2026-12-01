@@ -1,0 +1,40 @@
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  padding: $gap * 1.5 $gap;
+  text-align: center;
+  background: $color-card;
+  border-radius: $radius;
+  box-shadow: $shadow-card;
+
+  &__title {
+    margin-bottom: 12px;
+    font-family: $font-title;
+    font-size: 2rem;
+    line-height: 1.2;
+    color: $color-accent;
+
+    @include mobile {
+      font-size: 1.6rem;
+    }
+  }
+
+  &__text {
+    min-height: 4.8em;
+    margin-bottom: 16px;
+    line-height: 1.6;
+    color: $color-muted;
+  }
+
+  &__button {
+    margin-bottom: $gap;
+  }
+
+  &__sign {
+    margin-top: $gap;
+    font-family: $font-title;
+    font-style: italic;
+    color: $color-green;
+  }
+}

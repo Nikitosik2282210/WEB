@@ -1,0 +1,71 @@
+.tree {
+  position: relative;
+  width: 120px;
+  height: 150px;
+  margin: 0 auto $gap;
+
+  &__star {
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    width: 30px;
+    height: 30px;
+    background: $color-gold;
+    clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    transform: translateX(-50%);
+    animation: tree-twinkle 1.8s ease-in-out infinite alternate;
+
+    @media (prefers-reduced-motion: reduce) {
+      animation: none;
+    }
+  }
+
+  &__layer {
+    position: absolute;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-color: transparent transparent $color-green;
+    transform: translateX(-50%);
+
+    &--top {
+  top: 14px;
+  z-index: 3;
+  border-width: 0 32px 44px;
+}
+
+&--middle {
+  top: 44px;
+  z-index: 2;
+  border-width: 0 44px 54px;
+  border-bottom-color: $color-green-mid;
+}
+
+&--bottom {
+  top: 82px;
+  z-index: 1;
+  border-width: 0 56px 54px;
+  border-bottom-color: $color-green-dark;
+}
+  }
+
+  &__trunk {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 18px;
+    height: 14px;
+    background: $color-trunk;
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes tree-twinkle {
+  from {
+    opacity: 0.6;
+  }
+  to {
+    opacity: 1;
+  }
+}

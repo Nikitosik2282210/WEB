@@ -1,0 +1,10 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $gap;
+  font-family: $font-main;
+  color: $color-text;
+  background: linear-gradient(180deg, $color-bg-top, $color-bg-bottom);
+}

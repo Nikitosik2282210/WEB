@@ -1,0 +1,21 @@
+.button {
+  padding: 12px 28px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: $color-accent;
+  cursor: pointer;
+  transition: background $transition, transform $transition;
+
+  &:hover {
+    background: $color-accent-dark;
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 3px solid $color-gold;
+    outline-offset: 3px;
+  }
+}

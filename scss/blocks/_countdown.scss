@@ -1,0 +1,25 @@
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+
+  &__item {
+    padding: 12px 4px;
+    background: rgba($color-accent, 0.08);
+    border-radius: 12px;
+  }
+
+  &__value {
+    display: block;
+    font-family: $font-title;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: $color-accent;
+    font-variant-numeric: tabular-nums;
+  }
+
+  &__label {
+    font-size: 0.75rem;
+    color: $color-muted;
+  }
+}

@@ -1,0 +1,25 @@
+.snow {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+
+  &__flake {
+    position: absolute;
+    top: -10px;
+    background: $color-snow;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: snow-fall linear infinite;
+
+    @media (prefers-reduced-motion: reduce) {
+      animation: none;
+    }
+  }
+}
+
+@keyframes snow-fall {
+  to {
+    transform: translateY(105vh);
+  }
+}

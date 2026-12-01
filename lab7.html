@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>З Новим 2027 роком!</title>
+  <link rel="stylesheet" href="css/lab7.css">
+</head>
+<body class="page">
+
+  <div class="snow" id="snow" aria-hidden="true"></div>
+
+  <main class="card">
+    <div class="tree" aria-hidden="true">
+      <span class="tree__star"></span>
+      <span class="tree__layer tree__layer--top"></span>
+      <span class="tree__layer tree__layer--middle"></span>
+      <span class="tree__layer tree__layer--bottom"></span>
+      <span class="tree__trunk"></span>
+    </div>
+
+    <h1 class="card__title">З Новим 2027 роком!</h1>
+    <p class="card__text" id="wish">Нехай новий рік принесе тепло, добрі новини та сили на все задумане.</p>
+    <button class="button card__button" id="wish-btn" type="button">Інше побажання</button>
+
+    <section class="countdown" aria-label="Час до Нового року">
+      <div class="countdown__item"><span class="countdown__value" data-unit="days">0</span><span class="countdown__label">днів</span></div>
+      <div class="countdown__item"><span class="countdown__value" data-unit="hours">0</span><span class="countdown__label">годин</span></div>
+      <div class="countdown__item"><span class="countdown__value" data-unit="minutes">0</span><span class="countdown__label">хвилин</span></div>
+      <div class="countdown__item"><span class="countdown__value" data-unit="seconds">0</span><span class="countdown__label">секунд</span></div>
+    </section>
+
+    <p class="card__sign">З теплими побажаннями!</p>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
