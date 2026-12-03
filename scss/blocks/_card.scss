@@ -15,6 +15,15 @@
     line-height: 1.2;
     color: $color-accent;
 
+    &--sh{
+        transition: letter-spacing $transition, text-shadow $transition;
+
+        &:hover{
+            text-shadow: 2px 2px 0px black;
+            letter-spacing: 1px;
+        }
+    }
+
     @include mobile {
       font-size: 1.6rem;
     }
